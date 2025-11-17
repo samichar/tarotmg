@@ -1,0 +1,42 @@
+.main-content {
+  padding: 16px;
+  background-color: #f0f0f0;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  width: 80%;
+  margin: 40px auto;
+  display: block;
+}
+
+.library-preview {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  background-color: rgb(185, 175, 175);
+  padding: 8px;
+  width: min-content;
+}
+
+.separate-cards {
+  width: min-content;
+  max-width: 100%;
+  background-color: rgb(102, 102, 156);
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.body-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 16px;
+  gap: 32px;
+}
+
+.readings-card {
+  width: 400px;
+  max-width: 100%;
+  background-color: rgb(102, 102, 156);
+  padding: 8px;
+  border-radius: 8px;
+}
