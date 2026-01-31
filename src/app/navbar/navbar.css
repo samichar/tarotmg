@@ -1,8 +1,0 @@
-.navbar {
-  display: flex;
-  flex-direction: row;
-  padding: 8px;
-  gap: 16px;
-  background-color: rgb(206, 138, 206);
-  margin: 0;
-}

@@ -1,65 +1,152 @@
-<!-- <div class="main-content">
-  <mat-card>
-    <mat-card-header>
-      <mat-card-title>Home</mat-card-title>
-    </mat-card-header>
-    <mat-card-content>
-      <p>Welcome to the Tarot Journal App!</p>
-      <p>
-        This is the home page where you can find the latest updates and
-        features.
-      </p>
-    </mat-card-content>
-  </mat-card>
-</div> -->
+<div class="home-page">
+  <nav>
+    <div class="library-nav">
+      <!-- add stuff to nav to library -->
+      <a routerLink="/library"
+        ><img src="/library.png" alt="library navigation book"
+      /></a>
+      <h3>View your library!</h3>
+    </div>
+    <div class="animated-logo">
+      <!-- add stuff for animated logo using images -->
+      <a routerLink="/about">
+        <img
+          [src]="getCurrentLogo()"
+          alt="Animated Tarot Logo"
+          class="logo-image"
+        />
+      </a>
+    </div>
+    <div class="profile-nav">
+      <!-- add stuff to nav to profile -->
+      <h3>Welcome back,<br />Samantha Jackson!</h3>
+      <img src="/guest-profile-photo.png" alt="guest profile photo" />
+    </div>
+  </nav>
 
-<div class="body-content">
-  <div class="library-preview">
-    <div class="separate-cards">
-      <mat-card>
-        <mat-card-content>
-          <p>entry1</p>
-        </mat-card-content>
-      </mat-card>
-    </div>
-    <div class="separate-cards">
-      <mat-card>
-        <mat-card-content>
-          <p>entry2</p>
-        </mat-card-content>
-      </mat-card>
-    </div>
-    <div class="separate-cards">
-      <mat-card>
-        <mat-card-content>
-          <p>entry3</p>
-        </mat-card-content>
-      </mat-card>
-    </div>
-    <div class="separate-cards">
-      <mat-card>
-        <mat-card-content>
-          <p>entry4</p>
-        </mat-card-content>
-      </mat-card>
-    </div>
-    <div class="separate-cards">
-      <mat-card>
-        <mat-card-content>
-          <p>entry5</p>
-        </mat-card-content>
-      </mat-card>
-    </div>
-  </div>
+  <h3 class="recent-library-text">RECENT ENTRIES:</h3>
+  <body>
+    <div class="recent-library">
+      <!-- add stuff for recent library entries -->
+      <div class="entry">
+        <a routerLink="/library">
+          <svg width="150" height="150">
+            <defs>
+              <path id="top-curve" d="M 20, 100 A 80,80 0 0,1 180, 100" />
+              <path id="bottom-curve" d="M 20, 100 A 80,80 0 0,0 180, 100" />
+            </defs>
+            <text dominant-baseline="middle">
+              <textPath
+                href="#top-curve"
+                startOffset="50%"
+                text-anchor="middle"
+                dy="-2"
+              >
+                Jan 26th, 2026
+              </textPath>
+            </text>
+            <text dominant-baseline="middle">
+              <textPath
+                href="#bottom-curve"
+                startOffset="50%"
+                text-anchor="middle"
+                dy="2"
+              >
+                Weekly Reading
+              </textPath>
+            </text>
+          </svg>
 
-  <div class="cardoftheday-preview">
-    <mat-card>
-      <mat-card-header>
-        <mat-card-title>Readings</mat-card-title>
-      </mat-card-header>
-      <mat-card-content>
-        <p>Explore your tarot readings and interpretations.</p>
-      </mat-card-content>
-    </mat-card>
-  </div>
+          <img src="/cards/fool.png" alt="fool card" />
+        </a>
+      </div>
+
+      <div class="entry">
+        <a routerLink="/library">
+          <svg width="150" height="150">
+            <defs>
+              <path id="top-curve" d="M 15, 75 A 60,60 0 0,1 135, 75" />
+              <path id="bottom-curve" d="M 15, 75 A 60,60 0 0,0 135, 75" />
+            </defs>
+            <text dominant-baseline="middle">
+              <textPath
+                href="#top-curve"
+                startOffset="50%"
+                text-anchor="middle"
+                dy="-2"
+              >
+                Jan 12th, 2026
+              </textPath>
+            </text>
+            <text dominant-baseline="middle">
+              <textPath
+                href="#bottom-curve"
+                startOffset="50%"
+                text-anchor="middle"
+                dy="2"
+              >
+                Mark's Feelings
+              </textPath>
+            </text>
+          </svg>
+
+          <img src="/cards/magician.png" alt="magician card" />
+        </a>
+      </div>
+
+      <div class="entry">
+        <a routerLink="/library">
+          <svg width="150" height="150">
+            <defs>
+              <path id="top-curve" d="M 15, 75 A 60,60 0 0,1 135, 75" />
+              <path id="bottom-curve" d="M 15, 75 A 60,60 0 0,0 135, 75" />
+            </defs>
+            <text dominant-baseline="middle">
+              <textPath
+                href="#top-curve"
+                startOffset="50%"
+                text-anchor="middle"
+                dy="-2"
+              >
+                Jan 1st, 2026
+              </textPath>
+            </text>
+            <text dominant-baseline="middle">
+              <textPath
+                href="#bottom-curve"
+                startOffset="50%"
+                text-anchor="middle"
+                dy="2"
+              >
+                New Year Reflection
+              </textPath>
+            </text>
+          </svg>
+
+          <img src="/cards/kop.jpg" alt="kop card" />
+        </a>
+      </div>
+    </div>
+    <div class="cotd">
+      <!-- add stuff for card of the day -->
+      <div class="text">
+        <h3>CARD OF THE DAY</h3>
+        <h4>Jan. 31st, 2026</h4>
+      </div>
+
+      <div class="card-info">
+        <img src="/cards/kop.jpg" alt="kop card" />
+        <div class="card-info-text">
+          <h4>King of Pentacles</h4>
+          <p>
+            The King of Pentacles represents abundance, prosperity, and
+            financial security. This card signifies a time of stability and
+            success in your material endeavors. Embrace the qualities of
+            leadership, discipline, and practicality to achieve your goals.
+          </p>
+          <a routerLink="/cotd">FIND OUT MORE</a>
+        </div>
+      </div>
+    </div>
+  </body>
 </div>
